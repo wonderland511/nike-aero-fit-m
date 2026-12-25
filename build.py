@@ -166,14 +166,14 @@ page = f'''<!DOCTYPE html>
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
 <meta name="googlebot" content="noindex, nofollow">
 <meta name="color-scheme" content="dark light">
-<title>Nike Aero-FIT Stride — размер M</title>
+<title>Nike Aero-FIT для бега — размер M</title>
 <style>{CSS}</style>
 </head>
 <body>
 <header class="hero">
-  <p class="eyebrow">Nike Aero-FIT Stride · мужское · в наличии</p>
+  <p class="eyebrow">Nike Aero-FIT · беговая коллекция · мужское</p>
   <h1>Беговой комплект<br>в размере M</h1>
-  <p class="lead">6 вещей: лонгслив, двое шорт и футболки трёх цветов. Цены в долларах, фото и ссылки сразу на нужную вещь.</p>
+  <p class="lead">Вещи из коллекции Nike Aero-FIT для бега (линейка Stride): лонгслив, двое шорт и футболки трёх цветов. Цены в долларах, фото и ссылки сразу на нужную вещь.</p>
   <div class="chips"><span class="chip">Размер <b>M</b></span><span class="chip">Проверено {CHECKED}</span><span class="chip">Итого {fusd(TOT_U)}</span></div>
 </header>
 
@@ -182,6 +182,37 @@ page = f'''<!DOCTYPE html>
   <div class="sec-head"><div><h2>Что заказать</h2><p>Нажмите на строку, чтобы увидеть фото; «Купить» сразу открывает магазин.</p></div></div>
   <div class="summary">{srows}</div>
   <p class="fine">Курс: 1 R$ = ${rate_txt} (ЕЦБ, <a href="{RATE_URL}" target="_blank" rel="noopener">Frankfurter API</a>, на {RATE_DATE}; 25.12 ЕЦБ курс не публикует). Цены и наличие M проверены на сайтах магазинов {CHECKED}; основная цена — по Pix.</p>
+</section>
+
+<section class="sec">
+  <div class="fabric">
+    <div>
+      <h2>Что за ткань Aero-FIT</h2>
+      <p class="fab-lead">Беговая технология Nike: ткань не только сушит пот, а сама гонит воздух к коже.</p>
+      <ul class="facts">
+        <li><b>Нить и вязка.</b> Извитая нить (high-crimp): дышит каждая петля. Это свойство самой ткани, а не пропитка.</li>
+        <li><b>Сетка.</b> Овальные сетчатые зоны там, где бегун сильнее всего греется. Они приподнимают ткань — не липнет, даже мокрая.</li>
+        <li><b>Куда дует.</b> Ни вертикально, ни горизонтально: воздух проходит сквозь ткань к коже и растекается по коже под одеждой. Чем быстрее бег, тем сильнее поток.</li>
+      </ul>
+    </div>
+    <figure class="airfig">
+      <svg viewBox="0 0 360 140" class="airsvg" role="img" aria-label="Схема: воздух проходит сквозь сетку ткани к коже и растекается вдоль кожи">
+        <defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path class="ahead" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+        <text class="lbl" x="10" y="16">воздух снаружи</text>
+        <rect class="fab" x="10" y="48" width="50" height="12" rx="6"/><rect class="fab" x="74" y="48" width="50" height="12" rx="6"/>
+        <rect class="fab" x="138" y="48" width="50" height="12" rx="6"/><rect class="fab" x="202" y="48" width="50" height="12" rx="6"/>
+        <rect class="fab" x="266" y="48" width="34" height="12" rx="6"/>
+        <text class="lbl" x="308" y="58">ткань</text>
+        <path class="arr" d="M67,24 L67,86 Q67,100 81,100 L112,100" marker-end="url(#ah)"/>
+        <path class="arr" d="M131,24 L131,86 Q131,100 145,100 L176,100" marker-end="url(#ah)"/>
+        <path class="arr" d="M195,24 L195,86 Q195,100 209,100 L240,100" marker-end="url(#ah)"/>
+        <rect class="skin" x="10" y="110" width="290" height="18" rx="5"/>
+        <text class="lbl" x="308" y="123">кожа</text>
+      </svg>
+      <figcaption>Сквозь сетку — к коже, дальше — вдоль кожи</figcaption>
+    </figure>
+  </div>
+  <p class="fine">По данным Nike: «более чем вдвое больше воздуха», чем у прежней спортивной одежды Nike; ткань на 100% из текстильных отходов (переработанный полиэстер). Описание — <a href="https://www.nike.com/a/nike-aero-fit-for-running" target="_blank" rel="noopener">nike.com</a>, <a href="https://about.nike.com/en-GB/newsroom/releases/nike-unveils-aero-fit-performance-apparel-innovation-cooling-technology-for-a-hotter-world" target="_blank" rel="noopener">about.nike.com</a>.</p>
 </section>
 
 <section class="sec">

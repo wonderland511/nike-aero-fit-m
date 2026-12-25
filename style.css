@@ -151,3 +151,20 @@ main{max-width:1080px;margin:0 auto;padding:0 16px 64px}
 .lb-nav.prev{left:16px;top:50%;transform:translateY(-50%)}
 .lb-nav.next{right:16px;top:50%;transform:translateY(-50%)}
 .lb-count{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#ddd;font-size:14px;margin:0}
+
+/* Ткань Aero-FIT */
+:root{--air:#d4ff3a}
+@media (prefers-color-scheme: light){:root{--air:#4d7300}}
+.fabric{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow)}
+@media (max-width:760px){.fabric{grid-template-columns:1fr;padding:20px}}
+.fabric h2{margin:0}
+.fab-lead{color:var(--muted);margin:10px 0 0;font-size:16px}
+.fabric .facts b{font-weight:650}
+.airfig{margin:0;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:14px 12px 10px}
+.airsvg{width:100%;height:auto;display:block}
+.airsvg .lbl{fill:var(--muted);font:500 13.5px -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif}
+.airsvg .fab{fill:var(--muted);opacity:.55}
+.airsvg .skin{fill:var(--accent-soft);stroke:var(--air);stroke-width:1.2}
+.airsvg .arr{fill:none;stroke:var(--air);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.airsvg .ahead{fill:var(--air)}
+.airfig figcaption{color:var(--muted);font-size:13px;text-align:center;margin-top:6px}
