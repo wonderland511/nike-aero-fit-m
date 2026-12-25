@@ -166,14 +166,14 @@ page = f'''<!DOCTYPE html>
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
 <meta name="googlebot" content="noindex, nofollow">
 <meta name="color-scheme" content="dark light">
-<title>Nike Aero-FIT для бега — размер M</title>
+<title>Одежда Nike коллекции Aero-FIT</title>
 <style>{CSS}</style>
 </head>
 <body>
 <header class="hero">
   <p class="eyebrow">Nike Aero-FIT · беговая коллекция · мужское</p>
-  <h1>Беговой комплект<br>в размере M</h1>
-  <p class="lead">Вещи из коллекции Nike Aero-FIT для бега (линейка Stride): лонгслив, двое шорт и футболки трёх цветов. Цены в долларах, фото и ссылки сразу на нужную вещь.</p>
+  <h1>Одежда Nike<br>коллекции Aero-FIT</h1>
+  <p class="lead">Беговая линейка Stride: лонгслив, двое шорт и футболки трёх цветов. Цены в долларах, фото и ссылки сразу на нужную вещь.</p>
   <div class="chips"><span class="chip">Размер <b>M</b></span><span class="chip">Проверено {CHECKED}</span><span class="chip">Итого {fusd(TOT_U)}</span></div>
 </header>
 
