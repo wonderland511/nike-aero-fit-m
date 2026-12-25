@@ -122,10 +122,6 @@ def card(it, idx):
         parts.append(f'<button class="g-item" data-group="{it["id"]}" data-i="{i}" aria-label="Увеличить фото {i+1}">'
                      + img_tag(src, alt, eager=(idx == 0 and i == 0)) + '</button>')
     gal = "".join(parts)
-    sizes = "".join(
-        f'<span class="sz{" on" if k == "M" else ""}{"" if ok else " off"}" title="{"есть" if ok else "нет в наличии"}">{k}</span>'
-        for k, ok in it["sizes"])
-    sz_lbl = f'Размеры в {it["sizes_store"]}:' if it.get("sizes_store") else "Размеры в магазине:"
     o = best(it)
     stock_cls = "stock low" if o["low"] else "stock"
     btns = []
@@ -151,7 +147,6 @@ def card(it, idx):
       <div class="rec"><small>Размер</small><strong>M</strong></div>
       <div><span class="usd">{fusd(usd(o["pix"]))}</span><span class="brl">{fbrl(o["pix"])} {e(o["pix_note"])} · картой {fbrl(o["card"])} ({fusd(usd(o["card"]))}), {e(o["inst"])}</span><span class="{stock_cls}">{e(o["stock"])}</span></div>
     </div>
-    <div class="sizes"><span class="lbl">{sz_lbl}</span>{sizes}</div>
     <ul class="facts">{"".join(f"<li>{e(f)}</li>" for f in it["facts"])}</ul>
     <div class="actions">{"".join(btns)}</div>
     {alt}
