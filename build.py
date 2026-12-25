@@ -216,16 +216,6 @@ page = f'''<!DOCTYPE html>
 </section>
 
 <section class="sec">
-  <div class="sizebox">
-    <div class="bigm">M</div>
-    <div>
-      <p><b>Почему M.</b> По вашим меркам и таблице Nike ваш обычный размер — M (грудь 100,5 см, бёдра 96,5 см).</p>
-      <p class="muted">На карточках лонгслива и шорт Nike Brasil пишет: «Compre um tamanho menor que o usual» — берите на размер меньше обычного. M сядет чуть свободнее, чем задумал Nike, и не будет стеснять на бегу. Если нужно плотнее к телу — P тоже есть у всех трёх вещей Nike.</p>
-    </div>
-  </div>
-</section>
-
-<section class="sec">
   <div class="sec-head"><div><h2>Nike Brasil · 3 вещи</h2><p>Один магазин и одна доставка. Ссылка открывает нужный цвет, размер M выберите на странице.</p></div></div>
   <div class="cards">{"".join(card(it, i) for i, it in enumerate(ITEMS[:3]))}</div>
 </section>
